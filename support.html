@@ -72,28 +72,28 @@
 <section aria-labelledby="fixes">
 <h2 id="fixes">Two quick fixes</h2>
 <h3 id="resume-nothing">I pressed Resume and nothing opened</h3>
-<p>Resume opens the things you added to the Thread, and only those. If the Thread is empty, there is nothing to open. Open its page, press <strong>Add file</strong>, <strong>Add folder</strong>, <strong>Add link</strong> or <strong>Add app</strong>, then press <strong>Resume</strong> again. What opened may also be behind iThread’s window: press <strong>Go to your work</strong> to see it.</p>
+<p>Resume opens the things you added to the Thread, and only those. If the Thread is empty, there is nothing to open: press the <strong>+</strong> button under its name, choose <strong>File…</strong>, <strong>Folder…</strong>, <strong>Link…</strong> or <strong>App…</strong>, then resume again. What opened may also be behind iThread’s window: press <strong>Go to your work</strong> to see it.</p>
 <h3 id="no-icon">I can’t find iThread in the menu bar</h3>
-<p>Check that <strong>Settings › General › Show iThread in the menu bar</strong> is on. When the menu bar is full, macOS can hide the icon, for example behind the notch: open iThread from the Applications folder instead. Also check that iThread is allowed in <strong>System Settings › Menu Bar</strong>.</p>
+<p>Check that <strong>Settings › General › Icon in the menu bar</strong> is on. While it is off, iThread is paused. When the menu bar is full, macOS can hide the icon, for example behind the notch: open iThread from the Applications folder instead. Also check that iThread is allowed in <strong>System Settings › Menu Bar</strong>.</p>
 </section>
 <section aria-labelledby="start">
 <h2 id="start">Add, save, resume</h2>
 <h3 id="add">How do I add things to a Thread?</h3>
 <ol>
 <li>Press the + button at the top of the window (or Command-N), type a name and press <strong>Start Thread</strong>. If another Thread is active, the button says <strong>Save and start</strong>, with that Thread’s name: iThread saves its moment first.</li>
-<li>On the Thread’s page, press <strong>Add file</strong>, <strong>Add folder</strong>, <strong>Add link</strong> or <strong>Add app</strong>. You can also drag files, folders and apps into the box that says <strong>Drop files, folders or apps here</strong>.</li>
+<li>Press the <strong>+</strong> button beside the Thread’s things, on Home or on its page, and choose <strong>File…</strong>, <strong>Folder…</strong>, <strong>Link…</strong> or <strong>App…</strong>. You can also drop files, folders, apps and web addresses on the upper part of the page. If the Thread is not active, open the three dots on its page: <strong>Add</strong> is there, and <strong>Items</strong> lists what it holds.</li>
 <li>That’s it. Next time, Resume opens them together.</li>
 </ol>
-<p>iThread can open only what you add: a save does not add anything by itself. To take something out of a Thread, press <strong>Remove</strong> next to it. The file itself is not touched.</p>
+<p>iThread can open only what you add: a save does not add anything by itself. While the Thread is active, a click on one thing opens only that one. To take something out of a Thread, move the pointer over it and press the ×, or Control-click it and choose <strong>Remove</strong>. The file itself is not touched.</p>
 <h3 id="save">How do I stop working?</h3>
-<p>Press <strong>Save the moment</strong>, write a short <strong>Note to self</strong> if you like, and confirm. iThread keeps your note and the list of the apps on your screen, then the Thread rests until you come back. Your windows stay as they are. To save without the review, turn off <strong>Settings › General › Review before saving</strong>.</p>
+<p>Press <strong>Save the moment</strong>, write a short <strong>Note to self</strong> if you like, and confirm. iThread keeps your note and the list of the apps on your screen. When it says <strong>You can stop here</strong>, the Thread is saved, and it rests until you come back. Your windows stay as they are. To save without the review, turn off <strong>Settings › General › Review before saving</strong>.</p>
 <h3 id="resume">How do I pick up my work?</h3>
 <ol>
 <li>Find the Thread in Home or in the sidebar and press <strong>Resume</strong>.</li>
-<li>iThread shows your note and the items of the Thread. Press <strong>Resume</strong> again to open them, or <strong>Not now</strong> to leave.</li>
+<li>iThread shows where you were, your note and the things of the Thread. Press <strong>Resume</strong> again to open them, or <strong>Not now</strong> to leave.</li>
 <li>While they open you can press <strong>Stop</strong>. At the end, press <strong>Go to your work</strong>.</li>
 </ol>
-<p>If you have never saved a Thread, its page shows <strong>Start working</strong> instead. To open its items, press <strong>Open everything</strong>. Only one Thread is active at a time: if iThread says “Another Thread is active. Save its moment first.”, press <strong>Save the moment</strong> in that Thread, then try again.</p>
+<p>To begin without opening anything, press <strong>Start working</strong> on the page of a Thread you have not saved yet. If a Thread is still active but its things are closed, for example after a restart, press <strong>Open everything</strong>. Only one Thread is active at a time: if another one is, iThread saves its moment first, then takes you to the one you chose.</p>
 </section>
 <section aria-labelledby="opens">
 <h2 id="opens">What opens and what does not</h2>
@@ -106,15 +106,17 @@
 </ul>
 <p>An app that was only open when you saved is written in the save, but it does not come back by itself: add it to the Thread if you want it to. iThread does not take you back to a page or a line inside a document, does not reopen browser tabs you did not add as links, and does not move your windows.</p>
 <h3 id="not-opened">An item did not open. What can I do?</h3>
-<p>At the end of Resume, iThread shows the reason next to each item. The buttons <strong>Add again</strong> and <strong>Remove</strong> are on the Thread’s page. Here is what to do:</p>
+<p>At the end of Resume, iThread shows the reason next to each item. Here is what to do:</p>
 <ul>
-<li>“iThread can no longer reach this. Add it to the Thread again.”: open the Thread’s page, press <strong>Add again</strong> next to the item and choose it.</li>
-<li>“The file is no longer there.” or “The folder is no longer there.”: put it back where it was, or press <strong>Remove</strong> and add it from its new place.</li>
+<li>“iThread can no longer reach this.”: Control-click the item in the Thread, choose <strong>Add it again…</strong> and show iThread where it is. If the Thread is not active, the item is in the three dots of its page, under <strong>Items</strong>.</li>
+<li>“The file is no longer there.” or “The folder is no longer there.”: it was deleted or moved. Put it back where it was, or remove it and add it from its new place.</li>
+<li>“The disk … is not connected.”: connect the disk, then resume again. Nothing has to be added again.</li>
 <li>“It is in the Trash, so iThread does not open it.”: take it out of the Trash, then resume again.</li>
-<li>“is not installed on this Mac any more”: install the app again, or press <strong>Remove</strong>.</li>
+<li>“is not installed on this Mac any more”: install the app again, or remove it from the Thread.</li>
 <li>“it could run a program or install something”: for your safety, iThread does not open scripts, installers or disk images. If you trust the item, press <strong>Show in Finder</strong> and open it yourself.</li>
+<li>“it would be unpacked again each time”: your Mac unpacks a .zip file or another archive every time it is opened, so iThread leaves it to you. Press <strong>Show in Finder</strong> and open it yourself.</li>
 <li>“iThread does not open this kind of package on its own”: some documents are really folders, like a GarageBand song or an Xcode project. Press <strong>Show in Finder</strong> and open it yourself.</li>
-<li>“it opens whatever it points to”: the item is a shortcut to something else, such as a web link file or an alias. Add the real file, or the web address with <strong>Add link</strong>.</li>
+<li>“it opens whatever it points to”: the item is a shortcut to something else, such as a web link file or an alias. Add the real file, or add the web address as a link.</li>
 <li>“iThread could not check this in time”: the disk or the server is not answering. Connect it, then resume again.</li>
 <li>“Skipped because of your privacy settings.”: the item is in your exclusions. Look in <strong>Settings › Privacy</strong>.</li>
 </ul>
@@ -125,7 +127,7 @@
 <section aria-labelledby="around">
 <h2 id="around">Menu bar, shortcut and login</h2>
 <h3 id="menu-bar">What can I do from the menu bar?</h3>
-<p>Click the iThread icon to press <strong>Save the moment</strong>, to start or resume a Thread, or to turn on <strong>Pause observation</strong>. <strong>Open iThread</strong> brings the window back, and <strong>Quit iThread</strong> quits. The red button closes only the window: iThread stays in the menu bar. If you turned the icon off, closing the window quits iThread.</p>
+<p>Click the iThread icon to press <strong>Save the moment</strong> or <strong>Open everything</strong>, to go back to a recent Thread or start a new one, and to pause iThread with the switch beside <strong>Observation on</strong>. <strong>Open iThread</strong> brings the window back, and <strong>Quit</strong> quits. The red button closes only the window: iThread stays in the menu bar. If you turned the icon off, closing the window quits iThread.</p>
 <h3 id="shortcut">The keyboard shortcut does nothing</h3>
 <p>Control-Option-Command-S starts a save from any app. If nothing happens, check these things:</p>
 <ul>
@@ -141,15 +143,15 @@
 <section aria-labelledby="notes">
 <h2 id="notes">Pause, exclusions and window titles</h2>
 <h3 id="pause">How do I stop iThread from noting what I do?</h3>
-<p>Press <strong>Pause</strong> in Home, or turn off <strong>Observation on</strong> in the sidebar. To start again, press <strong>Turn back on</strong>. While paused, iThread notes nothing by itself. When you save the moment, it still notes what is open. To leave out one app or one folder, add it in <strong>Settings › Privacy</strong>, under <strong>Excluded apps</strong> or <strong>Excluded folders</strong>.</p>
+<p>Turn off the switch beside <strong>Observation on</strong>, at the foot of the sidebar or in the menu bar. To start again, turn it back on. While paused, iThread notes nothing by itself. When you save the moment, it still notes what is open. To leave out one app or one folder, press <strong>Add…</strong> in <strong>Settings › Privacy</strong>, under <strong>Never noted</strong>. This also deletes something from the saves you already have, and it can’t be undone: iThread says what goes, before you choose.</p>
 <h3 id="titles">Why don’t I see the titles of my windows?</h3>
 <p>macOS shows window titles to iThread only with a permission called Screen Recording. It is optional, and iThread takes no picture and no video.</p>
 <ol>
-<li>Open <strong>Settings › Capture</strong> and press <strong>Open System Settings</strong>.</li>
+<li>Open <strong>Settings › Privacy</strong> and, beside <strong>Window titles</strong>, press <strong>Open System Settings</strong>.</li>
 <li>In <strong>System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording</strong>, turn on iThread.</li>
 <li>If macOS asks, quit iThread and open it again.</li>
 </ol>
-<p>The titles of web browser windows are never kept, with or without the permission.</p>
+<p>The titles of web browser windows and of Finder windows are never kept, with or without the permission.</p>
 </section>
 <section aria-labelledby="pro">
 <h2 id="pro">Free and Pro</h2>
@@ -157,13 +159,13 @@
 <p>iThread is free for two Threads, with everything they need: add, save and resume. iThread Pro is a one-time purchase, with no subscription and no account. It adds:</p>
 <ul>
 <li><strong>Unlimited Threads</strong>;</li>
-<li><strong>Earlier saves</strong>, to go back to any past save of a Thread (the free version shows only the latest one);</li>
+<li><strong>Earlier saves</strong>, to read where you were each time you stopped (the free version shows only the latest save);</li>
 <li><strong>Copy brief for an AI</strong>, a short text about a Thread to paste into your AI app.</li>
 </ul>
 <h3 id="limit">I have two Threads and need a third</h3>
 <p>Archived Threads do not count. The sample Thread from the welcome guide does count, until you archive it or delete it. To archive a Thread, open <strong>More actions</strong> on its page and choose <strong>Archive</strong>. If it is active, press <strong>Save the moment</strong> first. You find it again under <strong>Archived</strong> in the sidebar. You can also delete a Thread, or get iThread Pro.</p>
 <h3 id="buy">How do I buy iThread Pro?</h3>
-<p>Open <strong>Settings › Pro</strong> and press the Buy button. It shows the price in your currency, and the App Store asks you to confirm.</p>
+<p>Open <strong>iThread Pro</strong>, in the iThread menu or in the sidebar, and press the Buy button. It shows the price in your currency, and the App Store asks you to confirm.</p>
 <ul>
 <li>“The price is not available right now.”: check your connection, then press <strong>Try again</strong>.</li>
 <li>“Waiting for approval.”: someone in your family has to approve the purchase. Pro arrives by itself as soon as they do.</li>
@@ -173,7 +175,7 @@
 <h3 id="restore">How do I restore my purchase?</h3>
 <ol>
 <li>Sign in to the App Store with the Apple Account you bought iThread Pro with.</li>
-<li>Open iThread. It usually finds your purchase by itself: <strong>Settings › Pro</strong> says “iThread Pro is active. Thank you.”</li>
+<li>Open iThread. It usually finds your purchase by itself: the page <strong>iThread Pro</strong>, in the iThread menu, says “You have iThread Pro.”</li>
 <li>If it does not, press <strong>Restore purchases</strong> there, and sign in if macOS asks you to.</li>
 </ol>
 <p>If iThread says “No purchase of iThread Pro was found for this Apple Account.”, check that the App Store is using the account you bought with, then try again. You never pay twice for the same purchase.</p>
@@ -189,12 +191,12 @@
 <section aria-labelledby="data">
 <h2 id="data">New Mac, and deleting your data</h2>
 <h3 id="new-mac">How do I move to a new Mac?</h3>
-<p>Your purchase follows your Apple Account: see <a href="#restore">How do I restore my purchase?</a> Your Threads are kept on each Mac, and iThread does not sync them. To bring them to a new Mac, move your data with <strong>Migration Assistant</strong>. After the move, some files and folders may need to be chosen again: press <strong>Add again</strong> next to them.</p>
+<p>Your purchase follows your Apple Account: see <a href="#restore">How do I restore my purchase?</a> Your Threads are kept on each Mac, and iThread does not sync them. To bring them to a new Mac, move your data with <strong>Migration Assistant</strong>. After the move, some files and folders may need to be chosen again: see <a href="#not-opened">An item did not open</a>.</p>
 <h3 id="delete">How do I delete my data?</h3>
 <ul>
-<li><strong>One Thread:</strong> on its page, open <strong>More actions</strong> and choose <strong>Delete Thread data…</strong>.</li>
-<li><strong>The earlier saves:</strong> in <strong>Settings › Privacy</strong>, press <strong>Delete earlier saves…</strong>. The latest save of every Thread stays.</li>
-<li><strong>Everything:</strong> in <strong>Settings › Privacy</strong>, next to <strong>Delete all iThread data</strong>, press <strong>Delete…</strong>, type the word iThread asks for and confirm.</li>
+<li><strong>One Thread:</strong> on its page, open <strong>More actions</strong> and choose <strong>Delete Thread…</strong>. The whole Thread goes, with its notes, its list of items, its saves and its history.</li>
+<li><strong>The earlier saves:</strong> in <strong>Settings › Privacy</strong>, press <strong>Delete earlier saves…</strong>. The notes of those saves go too. The latest save of every Thread stays.</li>
+<li><strong>Everything:</strong> in <strong>Settings › Privacy</strong>, next to <strong>All iThread data</strong>, press <strong>Delete…</strong>, type the word iThread asks for and confirm.</li>
 </ul>
 <p>Deleting is final. Your own files and apps are not touched.</p>
 <p>To remove what is left too (your settings and a small file that remembers your purchase), quit iThread and move it to the Trash. Then, in the Finder, choose <strong>Go › Go to Folder…</strong>, type <code>~/Library/Containers</code> and move the iThread folder to the Trash (it may be called <code>app.ithread.mac</code>). Your purchase is not lost: Apple keeps it with your Apple Account.</p>
@@ -218,6 +220,7 @@
 <li><strong>Price:</strong> free for two Threads. iThread Pro is a one-time purchase inside the app, with no subscription.</li>
 <li><strong>Languages:</strong> English and Italian.</li>
 <li><strong>Privacy:</strong> iThread collects no data, and everything stays on your Mac. <a href="privacy.html">Privacy policy</a></li>
+<li><strong>Publisher:</strong> Armando Maggiore.</li>
 </ul>
 </section>
 </div>
@@ -225,7 +228,7 @@
 </main>
 <footer class="foot">
   <nav aria-label="More"><a href="index.html">Home</a> <a href="support.html">Support</a> <a href="privacy.html">Privacy</a> <a href="mailto:appsm9011@gmail.com">appsm9011@gmail.com</a></nav>
-  <p>© 2026 iThread. iThread is not affiliated with or endorsed by Apple Inc. Apple, Finder, GarageBand, Mac, macOS and Xcode are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc., registered in the U.S. and other countries and regions. Mac App Store is a service mark of Apple Inc.</p>
+  <p>© 2026 Armando Maggiore. iThread is not affiliated with or endorsed by Apple Inc. Apple, Finder, GarageBand, Mac, macOS and Xcode are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc., registered in the U.S. and other countries and regions. Mac App Store is a service mark of Apple Inc.</p>
 </footer>
 </body>
 </html>

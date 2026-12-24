@@ -170,11 +170,12 @@ html:not(.js) .slot { display: none; }
 
 /* the app's own sheet, with the words it has today: 440 x 318 points on a computer, 350 x 300 on a phone */
 .card { position: relative; height: 100%; border-radius: 18px; background: #0f0f11; box-shadow: inset 0 0 0 1px rgba(255,255,255,.13); color: #fff; font-size: 15px; letter-spacing: -.005em; }
-.card-title { position: absolute; left: 32px; top: 16px; font-size: 20px; line-height: 24px; font-weight: 600; letter-spacing: -.025em; }
-.card-title::before { content: ""; position: absolute; left: -12px; top: 3.500px; width: 3px; height: 18px; border-radius: 2px; background: #ff375f; }
-.card-sub { position: absolute; left: 20px; top: 42px; font-size: 13.500px; line-height: 18px; color: #a1a1a6; }
-.card-head { position: absolute; left: 20px; top: 70px; font-size: 13.500px; line-height: 18px; font-weight: 600; } .card-head span { margin-left: .3em; font-weight: 400; color: #98989d; }
-.card ul { position: absolute; left: 20px; right: 20px; top: 93px; border-top: .5px solid rgba(255,255,255,.12); }
+/* the sheet as the app draws it since 24 December: a larger title, the bar beside the name, a sentence, "Not now" in words, no line over the foot */
+.card-title { position: absolute; left: 20px; top: 13px; font-size: 24px; line-height: 28px; font-weight: 700; letter-spacing: -.028em; }
+.card-sub::before { content: ""; position: absolute; left: -9px; top: 3px; width: 3px; height: 12px; border-radius: 1.500px; background: #ff375f; }
+.card-sub { position: absolute; left: 29px; top: 44px; font-size: 13.500px; line-height: 18px; color: #a1a1a6; }
+.card-head { position: absolute; left: 20px; right: 20px; top: 68px; font-size: 13.500px; line-height: 18px; white-space: nowrap; color: #c7c7cc; }
+.card ul { position: absolute; left: 20px; right: 20px; top: 93px; }
 .card li { position: relative; height: 40px; padding-left: 38px; }
 .card li + li::before { content: ""; position: absolute; left: 38px; right: 0; top: 0; border-top: .5px solid rgba(255,255,255,.12); }
 .card .sign { position: absolute; left: 0; top: 6px; width: 28px; height: 28px; border-radius: 7px; }
@@ -182,13 +183,16 @@ html:not(.js) .slot { display: none; }
 .card li span { display: block; font-size: 11.500px; line-height: 14px; color: #a1a1a6; }
 .card .one b { padding: 0; line-height: 40px; }
 .card li i { position: absolute; right: 0; top: 0; line-height: 40px; font-style: normal; font-size: 13.500px; color: #98989d; }
-.card-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; border-top: .5px solid rgba(255,255,255,.12); display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding: 0 16px 0 0; }
+.card-foot { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding: 0 16px 0 0; }
 .card .btn { height: 46px; padding: 0 21px; font-size: 17px; }
+.card .btn.no { background: none; box-shadow: none; color: #b4b4b9; } .card .btn.no:hover { color: #fff; }
+.card .btn.go { padding: 0 20px 0 16px; } .card .btn svg { width: 18px; height: 15px; margin-right: 6px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .card .btn::after { content: ""; position: absolute; inset: -9px -5px; }
 .sign { border-radius: 25%; fill: #fff; background: #1c1c1e; }
 .sign .line { fill: none; stroke: #fff; stroke-width: 1.300; }
 .sign .cut { fill: none; stroke: #1c1c1e; stroke-width: 1.200; stroke-linecap: round; }
-@media screen and (max-aspect-ratio: 1249/1000), screen and (max-width: 639.9px) { .card-title { top: 14px; } .card-sub { top: 39px; } .card-head { top: 65px; } .card ul { top: 87px; } .card li { height: 36px; padding-left: 36px; } .card li span { display: none; } .card li b, .card .one b { padding: 0; line-height: 36px; font-size: 14.500px; } .card .sign { top: 4px; } .card li i { line-height: 36px; } .card li + li::before { left: 36px; } .card-foot { height: 68px; } }
+img.real, .row img.real { object-fit: contain; background: none; border-radius: 0; }
+@media screen and (max-aspect-ratio: 1249/1000), screen and (max-width: 639.9px) { .card-title { top: 11px; font-size: 22px; } .card-sub { top: 40px; } .card-head { top: 62px; } .card-head span { display: none; } .card ul { top: 86px; } .card li { height: 36px; padding-left: 36px; } .card li span { display: none; } .card li b, .card .one b { padding: 0; line-height: 36px; font-size: 14.500px; } .card .sign { top: 4px; } .card li i { line-height: 36px; } .card li + li::before { left: 36px; } .card-foot { height: 68px; } }
 @media (min-aspect-ratio: 5/4) and (min-width: 640px) and (max-height: 479px) { .card .btn { height: 52px; font-size: 20px; } }
 
 .say { position: absolute; z-index: 0; left: calc(50% - 648 * var(--u)); right: calc(50% - 650 * var(--u)); top: calc(.4 * (var(--H) - 810 * var(--u)) + 691 * var(--u)); display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: calc(48 * var(--u)); font-size: clamp(16px, calc(22 * var(--u)), 32px); line-height: 1.34; font-weight: 600; letter-spacing: -.017em; }
